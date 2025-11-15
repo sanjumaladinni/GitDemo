@@ -1,0 +1,6 @@
+AbstractComponent\AbstractComponent.class
+PageObjectclass\CartPage.class
+PageObjectclass\ConfirmationPage.class
+PageObjectclass\Productcatlog.class
+PageObjectclass\CheckOutpage.class
+PageObjectclass\LandingPage.class
