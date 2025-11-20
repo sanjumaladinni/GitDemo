@@ -29,7 +29,7 @@ public class Productcatlog extends AbstractComponent {
 
 	@FindBy(css = "div[class*='col-lg-4']")
 	List<WebElement> products;
-
+//commit
 
 	public List<WebElement> getProductList() {
 		waitLoadpage();
