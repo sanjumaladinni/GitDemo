@@ -58,8 +58,7 @@ public class baseClass {
 
 		ObjectMapper mapper = new ObjectMapper();
 		List<HashMap<String, String>> data = mapper.readValue(JsonContant,
-				new TypeReference<List<HashMap<String, String>>>() {
-				});
+				new TypeReference<List<HashMap<String, String>>>() {});
 
 		return data;
 	}
